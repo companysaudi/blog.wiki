@@ -1,0 +1,2 @@
+<div class="ms-rtedir" dir="rtl">
+   <a href="https://awazel-alsafrrat.com.sa/"><span style="font-size: 24px; font-family: calibri;">شركة عوازل الصفرات</span></a><span style="font-size: 24px; font-family: calibri;">  تقدم خدمات كشف التسربات والعزل بأحدث التقنيات، مع ضمان دقة عالية وحماية فعالة للمباني من الرطوبة وتسرب المياه. تتميز باستخدام مواد عزل عالية الجودة وفريق متخصص لتحقيق أفضل النتائج.</span></div>
